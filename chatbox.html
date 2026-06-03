@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Creative Chatbox</title>
+  <link rel="stylesheet" href="chatboxstyle.css">
+</head>
+<body>
+  <div class="chatbox-container">
+    <div class="chatbox-header">
+      <img src="https://i.ibb.co/2Y6cNZF/avatar.png" alt="Avatar" class="avatar">
+      <h2>Live Chat</h2>
+      <button class="close-btn">&times;</button>
+    </div>
+    <ul class="chat-messages" id="chat-messages">
+      <li class="message bot">👋 Hi there! How can I help you today?</li>
+    </ul>
+    <div class="chatbox-input">
+      <input type="text" id="user-input" placeholder="Type your message...">
+      <button id="send-btn">Send</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+<script src="chatboxscript.js"></script>
+</html>
